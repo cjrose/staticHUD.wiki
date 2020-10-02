@@ -14,3 +14,5 @@ List of all customizations:
 * [Dimmer Remover](https://github.com/cjrose/staticHUD/wiki/Dimmer-Remover)
 * [Opaque HP and Ammo Bars](https://github.com/cjrose/staticHUD/wiki/Opaque-HP-and-Ammo-Bars)
 * [Resolution Fixes](https://github.com/cjrose/staticHUD/wiki/Resolution-Fixes)
+* [Main Menu Characters](https://github.com/cjrose/staticHUD/wiki/Menu-Characters)
+* [Trader Backpack](https://github.com/cjrose/staticHUD/wiki/Trader-Backpack)
