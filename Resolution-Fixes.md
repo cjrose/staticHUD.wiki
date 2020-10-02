@@ -1,0 +1,3 @@
+Unfortunately, TF2 HUD elements can be finicky, and in the case of creating the health bar, it is very reliant on the user's game resolution. staticHUD was made for 1920x1080, but you can enable this customization to fix your health bars from acting incorrectly in different versions.
+
+Navigate to the `staticHUD/_custom/_DISABLED` folder and move the `hpbar_resolutions` folder into the `_custom` folder. You will then need to open the `hpbar_resolutions` folder and edit the `.res` file within with your favorite text editor (Notepad++, Vim, etc.) to adjust it for your own setting. 
