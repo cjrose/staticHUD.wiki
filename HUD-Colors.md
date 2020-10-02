@@ -1,6 +1,6 @@
 Dislike a certain color in the HUD? Navigate to `staticHUD/_custom/` and open the `colors.res` file with a text editor of your choice (Notepad++, Vim, etc.). Here you can change the color of any of the base HUD colors. Please note, this will NOT change the color of the main menu borders and backgrounds, as those are handled with VTFs and cannot be changed easily with a `.res` file change.
 
-Here's a breackdown on each color entry and what it controls:
+Here's a breakdown on each color entry and what it controls:
 * shYellow        Controls scoreboard assist label and MvM wave count color
 * shWhite         Controls the majority of text and any white elements in the HUD
 * shBlack         Controls all black colors in HUD. Includes inventory background color and dropshadow color for ammo
