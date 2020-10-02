@@ -1,0 +1,1 @@
+To enable transparent viewmodels, navigate to `staticHUD/_custom/_DISABLED` and move `transparentviewmodels` to the `_custom` folder. Make sure to run the command `exec statichud_transparentviewmodels` whenever you plan to use this customization. (Or add the exec command to your autoexec).
