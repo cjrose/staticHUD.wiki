@@ -16,3 +16,4 @@ List of all customizations:
 * [Resolution Fixes](https://github.com/cjrose/staticHUD/wiki/Resolution-Fixes)
 * [Main Menu Characters](https://github.com/cjrose/staticHUD/wiki/Menu-Characters)
 * [Trader Backpack](https://github.com/cjrose/staticHUD/wiki/Trader-Backpack)
+* [No Player Class](https://github.com/cjrose/staticHUD/wiki/No-Player-Class)
