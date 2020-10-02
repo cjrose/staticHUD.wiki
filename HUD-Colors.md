@@ -3,13 +3,13 @@ Dislike a certain color in the HUD? Navigate to `staticHUD/_custom/` and open th
 ***
 
 Here's a breakdown on each color entry and what it controls:
-* **shYellow        ** - Controls scoreboard assist label and MvM wave count color
-* **shWhite         ** - Controls the majority of text and any white elements in the HUD
-* **shBlack         ** - Controls all black colors in HUD. Includes inventory background color and dropshadow color for ammo
-* **shGreen         ** - Controls inventory highlights, button colors
-* **shGray          ** - Controls text entries, and meters
-* **shRed           ** - Controls deaths label in scoreboard, engineer can't afford label, low health color
-* **shLightBlue     ** - Controls the damage label in the scoreboard
-* **shHPNormal      ** - Controls the color of the health
-* **shHPLow         ** - Controls the low health color
-* **shHPOverheal    ** - Controls the color of overheal
+* **shYellow** - Controls scoreboard assist label and MvM wave count color
+* **shWhite** - Controls the majority of text and any white elements in the HUD
+* **shBlack** - Controls all black colors in HUD. Includes inventory background color and dropshadow color for ammo
+* **shGreen** - Controls inventory highlights, button colors
+* **shGray** - Controls text entries, and meters
+* **shRed** - Controls deaths label in scoreboard, engineer can't afford label, low health color
+* **shLightBlue** - Controls the damage label in the scoreboard
+* **shHPNormal** - Controls the color of the health
+* **shHPLow** - Controls the low health color
+* **shHPOverheal** - Controls the color of overheal
