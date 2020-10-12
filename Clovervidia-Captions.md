@@ -1,5 +1,7 @@
 These captions are already placed in their required folders to be enabled, so you will not have to move any files. However, to enable these captions you will have to add some commands to your `autoexec.cfg` to enable them.
 
+As of `Release 10.12.2020` you can add `exec statichud_cc_regular` or `exec statichud_cc_comp` to your `autoexec.cfg` instead of the following commands.
+
 Add these commands to your `autoexec.cfg` to enable the regular Clovervidia captions.
 ```
 closecaption 1
