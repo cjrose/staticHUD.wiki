@@ -7,6 +7,7 @@ As of Beta **10.02.2020**, this wiki effectively replaces the **installation.txt
 Any questions you may still have can be answered in the HUD discord, found [here](https://discord.gg/NtQ3FsT).
 
 List of all customizations:
+* [Clovervidia Captions](https://github.com/cjrose/staticHUD/wiki/Clovervidia-Captions)
 * [HUD Crosshairs](https://github.com/cjrose/staticHUD/wiki/HUD-Crosshairs)
 * [Transparent Viewmodels](https://github.com/cjrose/staticHUD/wiki/Transparent-Viewmodels)
 * [Streamer Mode](https://github.com/cjrose/staticHUD/wiki/Streamer-Mode)
